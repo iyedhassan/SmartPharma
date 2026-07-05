@@ -1,0 +1,7 @@
+Id client	Nom	Prénom	Crédit
+4	fsf	fsfs	19.0	
+5	ik	pmm	14.0	
+7	mmmmm	mm	1.0	
+11	kk	ll	0.0	
+333	dhd	dghgd	33.0	
+1111	zdazdzad	dzadzadad	12.0	
